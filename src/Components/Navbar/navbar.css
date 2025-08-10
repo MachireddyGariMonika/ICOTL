@@ -1,0 +1,346 @@
+.navbar {
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1), 0 2px 4px -1px rgba(37, 99, 235, 0.06);
+  width: 100%;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  background: var(--background-white);
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.upperNavbar {
+  background-image: linear-gradient(to right, var(--primary-dark), var(--primary-blue));
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  padding: 0 2rem;
+}
+
+.mits_logo {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 4px solid white;
+  margin-top: 25px !important;
+  transition: transform 0.3s ease;
+}
+
+.mits_logo:hover {
+  transform: scale(1.05);
+}
+
+.ieee_logo {
+  background-color: white;
+  width: 170px;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+  padding: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.ieee_logo:hover {
+  transform: scale(1.05);
+}
+
+.upperNavBarLogo {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  margin-left: 2rem;
+}
+
+.titleText {
+  color: var(--background-white);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.upperNavItemsList {
+  display: flex;
+  justify-content: right;
+  gap: 1rem;
+  margin-right: 2rem;
+}
+
+.upperNavItems {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  min-width: auto;
+  height: 2.5rem;
+  text-align: center;
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.upperNavItems:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.upperNavItems_active {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  border-radius: 0.5rem;
+  min-width: auto;
+  height: 2.5rem;
+  text-align: center;
+  padding: 0.5rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.lowerNavbar {
+  padding: 0.75rem 2rem;
+  background-color: var(--background-light);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+}
+
+.lowerNavItemsList {
+  display: flex;
+  justify-content: end;
+  gap: 1.5rem;
+  align-items: center;
+  margin-right: 10px;
+  column-gap: 10px;
+  row-gap: 20px;
+}
+
+.lowerNavItems {
+  text-align: center;
+  background-color: #a7b7fd;
+  font-weight: 350 !important;
+  color: #1900ff;
+  font-weight: 450 !important;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  width: auto;
+  height: 28px;
+  font-weight: 500 !important;
+  padding: 3px 15px;
+}
+.lowerNavItems_active {
+  text-align: center;
+  background-color: #061d86;
+  font-weight: 350 !important;
+  color: #ffffff;
+  font-weight: 450 !important;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  width: auto;
+  height: 28px;
+  font-weight: 500 !important;
+  padding: 3px 15px;
+
+}
+
+@media screen and (max-width: 1200px) and (min-width: 900px) {
+  .mits_logo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .collegeTitle {
+    font-size: 23px;
+  }
+}
+
+
+
+
+@media screen and (max-width: 1100px) and (min-width: 900px) {
+  .lowerNavItems {
+    font-size: 17px;
+    padding-top: 5px;
+  }
+  .lowerNavItems_active {
+    font-size: 17px;
+    padding-top: 5px;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .mits_logo {
+    width: 70px;
+    height: 70px;
+    margin: 17px 0px 0px 10px !important;
+  }
+
+  .upperNavbar {
+    align-items: flex-start;
+  }
+
+  .upperNavBarLogo {
+    margin-top: -10px;
+    margin-left: 20px;
+  }
+
+  .container {
+    display: inline-block;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 20px;
+  }
+
+  .bar1,
+  .bar2,
+  .bar3 {
+    width: 28px;
+    height: 4px;
+    background-color: #1900ff;
+    margin: 4px 0;
+    transition: 0.4s;
+  }
+
+  .change .bar1 {
+    transform: translate(0, 8px) rotate(-45deg);
+  }
+
+  .change .bar2 {
+    opacity: 0;
+  }
+
+  .change .bar3 {
+    transform: translate(0, -8px) rotate(45deg);
+  }
+
+  .navbar .upperNavItemsList {
+    display: none;
+  }
+
+  .navbar.open {
+    display: grid !important;
+  }
+
+  .lowerNavItemsList {
+    display: none;
+    height: 0px;
+  }
+
+  .lowerNavbar {
+    height: 40px;
+  }
+
+  .lowerNavbar.open {
+    height: 275px;
+    display: grid;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .lowerNavbar.open .lowerNavItemsList {
+    display: grid;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    margin-left: 20px;
+    height: 0px;
+    padding: 10px !important;
+    margin-top: -10px;
+  }
+
+  .upperNavbar.open {
+    height: 220px;
+    display: block;
+  }
+
+  .upperNavbar.open .upperNavItemsList {
+    display: grid;
+    justify-content: center;
+    position: absolute;
+    left: 40%;
+    top: 60px;
+  }
+
+  .upperNavbar.open .upperNavBarLogo {
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: -40px;
+  }
+
+  .collegeTitle {
+    font-size: 21px;
+  }
+
+  .container {
+    visibility: visible;
+  }
+
+  .lowerNavbar.open .collegeTitle {
+    font-size: 20px;
+  }
+
+  .lowerNavbar .lowerNavItemsList {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .upperNavBarLogo {
+    margin-left: 0px;
+  }
+
+  .upperNavbar.open {
+    height: 210px;
+    display: block;
+  }
+
+  .upperNavbar.open .upperNavBarLogo {
+    display: flex;
+    justify-content: start;
+    margin-left: 10px;
+    column-gap: 20px;
+  }
+
+  .lowerNavbar {
+    height: 40px;
+  }
+  .collegeTitle {
+    font-size: 20px;
+  }
+
+  .lowerNavbar.open .collegeTitle {
+    margin-top: -80px;
+  }
+
+  .upperNavbar.open .upperNavItemsList {
+    display: grid;
+    position: absolute;
+    left: 27%;
+    top: 55px;
+  }
+
+  .titleText {
+    font-size: 30px !important;
+    right: 0px;
+  }
+}
